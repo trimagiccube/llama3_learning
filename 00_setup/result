@@ -1,0 +1,45 @@
+============================================================
+  LLaMA 3 学习环境 — 完整验证
+============================================================
+
+[1] GPU & CUDA 检查
+----------------------------------------
+  ✅ PyTorch 版本: 2.5.1+cu121
+  ✅ CUDA 可用: True
+  ✅ GPU 名称: NVIDIA GeForce RTX 4060 Ti
+  ✅ GPU 显存: 7.5 GB
+  ✅ CUDA 版本: 12.1
+  ✅ cuDNN 版本: 90100
+  ✅ GPU 计算测试: 1000x1000 矩阵乘法成功, 结果 shape=torch.Size([1000, 1000])
+  ✅ FP16 支持: FP16 矩阵乘法成功
+  ✅ BF16 支持: BF16 支持 ✓
+
+[2] Python 包检查
+----------------------------------------
+  ✅ Hugging Face Transformers: 5.3.0
+  ✅ ModelScope (模型下载): 1.35.1
+  ✅ Accelerate (混合精度/多GPU): 1.13.0
+  ✅ bitsandbytes (量化): 0.49.2
+  ✅ PEFT (LoRA微调): 0.18.1
+  ✅ Datasets (数据集): 4.8.3
+  ✅ SentencePiece (Tokenizer): 0.2.1
+  ✅ tiktoken (Tokenizer): 0.12.0
+  ✅ SciPy (科学计算): 1.15.3
+
+[3] 模型加载测试
+----------------------------------------
+    从 ModelScope 缓存查找: LLM-Research/Meta-Llama-3-8B-Instruct
+Downloading Model from https://www.modelscope.cn to directory: /home/yanxw/.cache/modelscope/hub/models/LLM-Research/Meta-Llama-3-8B-Instruct
+    找到本地路径: /home/yanxw/.cache/modelscope/hub/models/LLM-Research/Meta-Llama-3-8B-Instruct
+    尝试加载: /home/yanxw/.cache/modelscope/hub/models/LLM-Research/Meta-Llama-3-8B-Instruct
+  ✅ 模型加载与推理: 成功! [GPU] 模型=/home/yanxw/.cache/modelscope/hub/models/LLM-Research/Meta-Llama-3-8B-Instruct
+    生成文本: Hello, I am interested in the 2017 Chevrolet Silverado 1500 and would like to re...
+
+[4] Profiling 能力检查
+----------------------------------------
+  ✅ PyTorch Profiler: 捕获到 5 个 CUDA 事件
+
+============================================================
+  🎉 所有检查通过! 环境已就绪!
+  下一步: 阅读 01_architecture/architecture_guide.md
+============================================================
